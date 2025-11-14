@@ -6,3 +6,4 @@ Quickstart:
     (cd geodesk-tiles && make)
     geodesk-tiles/build/Release/server planet-latest.osm.gol ocean.gol
 
+Tiles served at http://...:8080/v1/{z}/{x}/{y}
